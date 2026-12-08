@@ -88,4 +88,4 @@ jupyter notebook main.ipynb
 ## Notes
 
 - Avoid running the pipeline late at night — fewer buses operate and the data is less representative
-- The pipeline is designed to keep running continuously; use `Ctrl+C` to stop gracefully
+- The pipeline is designed to keep running continuously; use `Ctrl+C` to stop
